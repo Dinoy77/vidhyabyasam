@@ -5,20 +5,27 @@ const MOCK_ANNOUNCEMENTS = [
 
   {
     id: 1,
-    text: "KEAM 2026 - SIXTH ROUND ALLOTMENT TO BDS COURSES: FACILITY TO REGISTER NEW OPTIONS OPENED.",
+    text: "KEAM 2026 - ADMISSION TO AYURVEDA/HOMOEO/SIDDHA/UNANI/MEDICAL ALLIED COURSES: SECOND ROUND STRAY VACANCY ALLOTMENT PUBLISHED.",
     link: "https://cee.kerala.gov.in/keam2026/notification",
     isNew: true,
   },
 
   {
     id: 2,
-    text: "KEAM 2026 - ADMISSION TO AYURVEDA/HOMOEO/SIDDHA/UNANI/MEDICAL ALLIED COURSES: STRAY VACANCY ALLOTMENT (SVR-1) PUBLISHED.",
+    text: "KEAM 2026 - AYUSH COURSES (BAMS/BHMS/BSMS/BUMS): REVISED FINAL RANK LIST & CATEGORY LIST PUBLISHED.",
     link: "https://cee.kerala.gov.in/keam2026/notification",
     isNew: true,
   },
 
   {
     id: 3,
+    text: "KEAM 2026 - ROUND 6 ALLOTMENT (PHASE 2) NOTIFICATION PUBLISHED.",
+    link: "https://cee.kerala.gov.in/keam2026/notification",
+    isNew: true,
+  },
+
+  {
+    id: 4,
     text: "KEAM College Predictor: Enter your rank to predict admission chances!",
     link: "/keam-predictor",
     isNew: true
