@@ -1,5 +1,27 @@
 [
   {
+    "id": 2612180659,
+    "icon": "📊",
+    "color": "#059669",
+    "bg": "#ECFDF5",
+    "tag": "Result Live",
+    "title": "NEET UG 2026: MCC Releases Results Of Second 'Stray Vacancy Round'; 204 Seats Vacant",
+    "isNotification": true,
+    "date": "Action Required Now",
+    "publishedAt": "2026-12-18",
+    "image": "https://t3.ftcdn.net/jpg/05/74/27/88/360_F_574278839_xIZoXlQS8fnbf65nhwfFpGa6UKVAEbl6.jpg",
+    "description": "Results and performance tracking announcement for NEET UG 2026: MCC Releases Results Of Second 'Stray Vacancy Round'; 204 Seats Vacant. The evaluation board has activated the official scorecard lookup links for MBBS, BDS aspirants. Candidates are advised to keep their registration number and date of birth ready to access their individual rank status, verify qualifying cutoff marks, and print their provisional mark sheets for upcoming verification rounds.",
+    "eligibility": "Registered entrance exam aspirants updating dynamic official examination results scorecards for current session criteria evaluation.",
+    "applyLink": "",
+    "courses": [
+      "MBBS",
+      "BDS",
+      "BAMS",
+      "BHMS"
+    ],
+    "state": "All India"
+  },
+  {
     "id": 2612180459,
     "icon": "🎯",
     "color": "#059669",
