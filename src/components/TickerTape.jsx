@@ -3,22 +3,29 @@ import React, { useState, useEffect } from 'react';
 // You can customize the content and link here
 const MOCK_ANNOUNCEMENTS = [
 
-    {
+     {
     id: 1,
-    text: "KEAM 2026 - ADMISSION TO AYURVEDA/HOMOEO/SIDDHA/UNANI/MEDICAL ALLIED COURSES: THIRD ROUND STRAY VACANCY ALLOTMENT PUBLISHED.",
-    link: "https://cee.kerala.gov.in/keam2026/notification",
+    text: "KEAM 2027 - APPLICATIONS TO BE INVITED SOON: NOTIFICATION ISSUED FOR COLLECTING RESERVATION CERTIFICATES IN ADVANCE.",
+    link: "https://cee.kerala.gov.in/KEAM/",
     isNew: true,
   },
 
   {
     id: 2,
-    text: "KEAM 2026 - AYUSH COURSES (BAMS/BHMS/BSMS/BUMS): REVISED FINAL RANK LIST PUBLISHED.",
+    text: "KEAM 2026 - ADMISSION TO AYURVEDA/HOMOEO/SIDDHA/UNANI/MEDICAL ALLIED COURSES: THIRD ROUND STRAY VACANCY ALLOTMENT PUBLISHED.",
     link: "https://cee.kerala.gov.in/keam2026/notification",
-    isNew: true,
+    isNew: false,
   },
 
   {
     id: 3,
+    text: "KEAM 2026 - AYUSH COURSES (BAMS/BHMS/BSMS/BUMS): REVISED FINAL RANK LIST PUBLISHED.",
+    link: "https://cee.kerala.gov.in/keam2026/notification",
+    isNew: false,
+  },
+
+  {
+    id: 4,
     text: "KEAM College Predictor: Enter your rank to predict admission chances!",
     link: "/keam-predictor",
     isNew: true
