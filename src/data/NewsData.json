@@ -1,5 +1,89 @@
 [
   {
+    "id": 2612300411,
+    "icon": "📝",
+    "color": "#D97706",
+    "bg": "#FEF3C7",
+    "tag": "Answer Key Out",
+    "title": "UGC NET 2026: Objection Portal Closes Today, Know How Final Answer Key Is Prepared",
+    "isNotification": true,
+    "date": "Action Required Now",
+    "publishedAt": "2026-12-30",
+    "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800&auto=format&fit=crop&q=80",
+    "description": "Answer key and response sheet notification concerning UGC NET 2026: Objection Portal Closes Today, Know How Final Answer Key Is Prepared. The testing agency has released the provisional solutions and candidate OMR sheets online. Aspirants applying for Ph.D. Eligibility, Junior Research Fellowship (JRF) can now cross-verify their recorded responses against the official key, calculate their estimated scores, and submit formal objections through the challenge window within the stipulated deadline.",
+    "eligibility": "Registered entrance exam aspirants updating dynamic provisional answer key evaluation scripts for current session criteria evaluation.",
+    "applyLink": "",
+    "courses": [
+      "Ph.D. Eligibility",
+      "Junior Research Fellowship (JRF)"
+    ],
+    "state": "All India"
+  },
+  {
+    "id": 2612300409,
+    "icon": "📝",
+    "color": "#D97706",
+    "bg": "#FEF3C7",
+    "tag": "Answer Key Out",
+    "title": "UGC NET December 2027: Answer key challenge ends today",
+    "isNotification": true,
+    "date": "Action Required Now",
+    "publishedAt": "2026-12-30",
+    "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800&auto=format&fit=crop&q=80",
+    "description": "Answer key and response sheet notification concerning UGC NET December 2027: Answer key challenge ends today. The testing agency has released the provisional solutions and candidate OMR sheets online. Aspirants applying for Ph.D. Eligibility, Junior Research Fellowship (JRF) can now cross-verify their recorded responses against the official key, calculate their estimated scores, and submit formal objections through the challenge window within the stipulated deadline.",
+    "eligibility": "Registered entrance exam aspirants updating dynamic provisional answer key evaluation scripts for current session criteria evaluation.",
+    "applyLink": "",
+    "courses": [
+      "Ph.D. Eligibility",
+      "Junior Research Fellowship (JRF)"
+    ],
+    "state": "All India"
+  },
+  {
+    "id": 2612300406,
+    "icon": "🖥️",
+    "color": "#7C3AED",
+    "bg": "#F5F0FF",
+    "tag": "Counselling",
+    "title": "NEET PG 2026 counselling delay leaves candidates uncertain, Doctors demand round 3 commencement",
+    "isNotification": false,
+    "date": "Action Required Now",
+    "publishedAt": "2026-12-30",
+    "image": "https://t3.ftcdn.net/jpg/05/74/27/88/360_F_574278839_xIZoXlQS8fnbf65nhwfFpGa6UKVAEbl6.jpg",
+    "description": "Critical timeline update regarding NEET PG 2026 counselling delay leaves candidates uncertain, Doctors demand round 3 commencement, systemic .... Authorities have issued an official notification modifying the operational schedule and deadlines for MBBS, BDS admissions. Applicants must strictly note these revised dates for option registration, document uploading, and fee payment to ensure their candidature is not rejected during the final processing phase.",
+    "eligibility": "Registered entrance exam aspirants updating dynamic web option entry configurations and portal registrations for current session criteria evaluation.",
+    "applyLink": "",
+    "courses": [
+      "MBBS",
+      "BDS",
+      "BAMS",
+      "BHMS"
+    ],
+    "state": "All India"
+  },
+  {
+    "id": 2612300405,
+    "icon": "🎓",
+    "color": "#1B6CA8",
+    "bg": "#EBF5FF",
+    "tag": "LIVE UPDATE",
+    "title": "NEET PG, NEET SS Admission: Expert committee recommends rank-based merit system, Centre tells R",
+    "isNotification": false,
+    "date": "Action Required Now",
+    "publishedAt": "2026-12-30",
+    "image": "https://t3.ftcdn.net/jpg/05/74/27/88/360_F_574278839_xIZoXlQS8fnbf65nhwfFpGa6UKVAEbl6.jpg",
+    "description": "Results and performance tracking announcement for NEET PG, NEET SS Admission: Expert committee recommends rank-based merit system, Centre tells Rajya Sabha. The evaluation board has activated the official scorecard lookup links for MBBS, BDS aspirants. Candidates are advised to keep their registration number and date of birth ready to access their individual rank status, verify qualifying cutoff marks, and print their provisional mark sheets for upcoming verification rounds.",
+    "eligibility": "Registered entrance exam aspirants updating dynamic counselling data tracking for current session criteria evaluation.",
+    "applyLink": "",
+    "courses": [
+      "MBBS",
+      "BDS",
+      "BAMS",
+      "BHMS"
+    ],
+    "state": "All India"
+  },
+  {
     "id": 2612290457,
     "icon": "🎓",
     "color": "#1B6CA8",
