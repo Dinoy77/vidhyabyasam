@@ -1,5 +1,67 @@
 [
   {
+    "id": 2701010846,
+    "icon": "📊",
+    "color": "#059669",
+    "bg": "#ECFDF5",
+    "tag": "Result Live",
+    "title": "NEET-PA Ayurveda Gurukulam results declared; 956 candidates qualify for admission to 300 BAMS s",
+    "isNotification": true,
+    "date": "Action Required Now",
+    "publishedAt": "2027-01-01",
+    "image": "https://t3.ftcdn.net/jpg/05/74/27/88/360_F_574278839_xIZoXlQS8fnbf65nhwfFpGa6UKVAEbl6.jpg",
+    "description": "Results and performance tracking announcement for NEET-PA Ayurveda Gurukulam results declared; 956 candidates qualify for admission to 300 BAMS seats across five Gurukuls. The evaluation board has activated the official scorecard lookup links for MBBS, BDS aspirants. Candidates are advised to keep their registration number and date of birth ready to access their individual rank status, verify qualifying cutoff marks, and print their provisional mark sheets for upcoming verification rounds.",
+    "eligibility": "Registered entrance exam aspirants updating dynamic official examination results scorecards for current session criteria evaluation.",
+    "applyLink": "",
+    "courses": [
+      "MBBS",
+      "BDS",
+      "BAMS",
+      "BHMS"
+    ],
+    "state": "All India"
+  },
+  {
+    "id": 2701010841,
+    "icon": "📝",
+    "color": "#D97706",
+    "bg": "#FEF3C7",
+    "tag": "Answer Key Out",
+    "title": "CSIR NET Answer Key December 2026: Challenge by 3 January, Rs 200 Fee",
+    "isNotification": true,
+    "date": "Action Required Now",
+    "publishedAt": "2027-01-01",
+    "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800&auto=format&fit=crop&q=80",
+    "description": "Answer key and response sheet notification concerning CSIR NET Answer Key December 2026: Challenge by 3 January, Rs 200 Fee. The testing agency has released the provisional solutions and candidate OMR sheets online. Aspirants applying for Ph.D. Eligibility, Junior Research Fellowship (JRF) can now cross-verify their recorded responses against the official key, calculate their estimated scores, and submit formal objections through the challenge window within the stipulated deadline.",
+    "eligibility": "Registered entrance exam aspirants updating dynamic provisional answer key evaluation scripts for current session criteria evaluation.",
+    "applyLink": "",
+    "courses": [
+      "Ph.D. Eligibility",
+      "Junior Research Fellowship (JRF)"
+    ],
+    "state": "All India"
+  },
+  {
+    "id": 2701010840,
+    "icon": "📝",
+    "color": "#D97706",
+    "bg": "#FEF3C7",
+    "tag": "Answer Key Out",
+    "title": "CSIR UGC NET December 2026 answer key out; raise objections by January 3",
+    "isNotification": true,
+    "date": "Action Required Now",
+    "publishedAt": "2027-01-01",
+    "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800&auto=format&fit=crop&q=80",
+    "description": "Answer key and response sheet notification concerning CSIR UGC NET December 2026 answer key out; raise objections by January 3. The testing agency has released the provisional solutions and candidate OMR sheets online. Aspirants applying for Ph.D. Eligibility, Junior Research Fellowship (JRF) can now cross-verify their recorded responses against the official key, calculate their estimated scores, and submit formal objections through the challenge window within the stipulated deadline.",
+    "eligibility": "Registered entrance exam aspirants updating dynamic provisional answer key evaluation scripts for current session criteria evaluation.",
+    "applyLink": "",
+    "courses": [
+      "Ph.D. Eligibility",
+      "Junior Research Fellowship (JRF)"
+    ],
+    "state": "All India"
+  },
+  {
     "id": 2701010438,
     "icon": "🎓",
     "color": "#1B6CA8",
